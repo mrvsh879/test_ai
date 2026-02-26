@@ -1,0 +1,286 @@
+{
+  "questions": [
+
+    /* ================= A1 ================= */
+
+    {
+      "id": "A1-1",
+      "level": "A1",
+      "q": "Jak se řekne 'hello' česky?",
+      "options": ["Ahoj", "Děkuji", "Prosím", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A1-2",
+      "level": "A1",
+      "q": "Vyber správný tvar: Já ___ student.",
+      "options": ["jsem", "jsi", "je", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A1-3",
+      "level": "A1",
+      "q": "Kolik je 5 + 3?",
+      "options": ["8", "7", "6", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A1-4",
+      "level": "A1",
+      "q": "Vyber správný překlad: 'I live in Prague'",
+      "options": [
+        "Bydlím v Praze",
+        "Pracuji v Praze",
+        "Jedu do Prahy",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "A1-5",
+      "level": "A1",
+      "q": "Jaké je správné zájmeno?",
+      "options": ["já", "mě", "mi", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A1-6",
+      "level": "A1",
+      "q": "Vyber správný tvar slovesa: Ona ___ doma.",
+      "options": ["je", "jsou", "jsem", "Nevím"],
+      "answerIdx": 0
+    },
+
+    /* ================= A2 ================= */
+
+    {
+      "id": "A2-1",
+      "level": "A2",
+      "q": "Vyber správný tvar: My ___ do práce každý den.",
+      "options": ["chodíme", "chodím", "chodí", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A2-2",
+      "level": "A2",
+      "q": "Jaký je minulý čas od 'jít' (já)?",
+      "options": ["šel jsem", "jdu", "půjdu", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A2-3",
+      "level": "A2",
+      "q": "Vyber správný překlad: 'I was at home'",
+      "options": ["Byl jsem doma", "Jsem doma", "Budu doma", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A2-4",
+      "level": "A2",
+      "q": "Doplň: Nemám ___ čas.",
+      "options": ["žádný", "žádná", "žádné", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "A2-5",
+      "level": "A2",
+      "q": "Vyber správnou větu:",
+      "options": [
+        "On má velký dům",
+        "On má velká dům",
+        "On má velké dům",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "A2-6",
+      "level": "A2",
+      "q": "Jak se řekne 'because'?",
+      "options": ["protože", "ale", "nebo", "Nevím"],
+      "answerIdx": 0
+    },
+
+    /* ================= B1 ================= */
+
+    {
+      "id": "B1-1",
+      "level": "B1",
+      "q": "Vyber správný tvar: Když jsem ___ domů, pršelo.",
+      "options": ["šel", "jdu", "půjdu", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "B1-2",
+      "level": "B1",
+      "q": "Vyber správnou spojku:",
+      "options": ["i když", "protože", "ale", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "B1-3",
+      "level": "B1",
+      "q": "Co znamená 'zkušenost'?",
+      "options": ["experience", "job", "money", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "B1-4",
+      "level": "B1",
+      "q": "Vyber správnou větu:",
+      "options": [
+        "Kdybych měl čas, přišel bych",
+        "Kdyby mám čas, přijdu",
+        "Kdyby měl čas, přijdu",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "B1-5",
+      "level": "B1",
+      "q": "Vyber správný překlad: 'I have been working here for 2 years'",
+      "options": [
+        "Pracuji tady dva roky",
+        "Pracoval jsem tady",
+        "Budu pracovat",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+
+    {
+      "id": "B1-O-1",
+      "level": "B1",
+      "type": "open",
+      "q": "Napiš krátký e-mail kolegovi: omluv se, že nepřijdeš do práce, vysvětli proč a navrhni řešení.",
+      "minWords": 60,
+      "maxWords": 120
+    },
+
+    /* ================= B2 ================= */
+
+    {
+      "id": "B2-1",
+      "level": "B2",
+      "q": "Vyber správnou větu:",
+      "options": [
+        "Kdybych to věděl, udělal bych to jinak",
+        "Kdybych to vím, udělám jinak",
+        "Kdyby věděl, udělám jinak",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "B2-2",
+      "level": "B2",
+      "q": "Co znamená 'navzdory'?",
+      "options": ["despite", "because", "and", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "B2-3",
+      "level": "B2",
+      "q": "Vyber správný tvar:",
+      "options": [
+        "Byl bych přišel",
+        "Byl jsem přišel",
+        "Byl přijdu",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "B2-4",
+      "level": "B2",
+      "q": "Vyber správný význam slova 'dosažení':",
+      "options": ["achievement", "failure", "problem", "Nevím"],
+      "answerIdx": 0
+    },
+
+    {
+      "id": "B2-O-1",
+      "level": "B2",
+      "type": "open",
+      "q": "Popiš problém ve svém městě a navrhni řešení. Uveď výhody i nevýhody.",
+      "minWords": 120,
+      "maxWords": 180
+    },
+
+    /* ================= C1 ================= */
+
+    {
+      "id": "C1-1",
+      "level": "C1",
+      "q": "Vyber správnou větu:",
+      "options": [
+        "Přestože měl málo času, dokončil projekt",
+        "I když má málo času, dokončil",
+        "Přesto má čas, dokončil",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+    {
+      "id": "C1-2",
+      "level": "C1",
+      "q": "Co znamená 'převážně'?",
+      "options": ["mostly", "rarely", "never", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "C1-3",
+      "level": "C1",
+      "q": "Vyber správnou formulaci (formální styl):",
+      "options": [
+        "Dovolte mi Vás informovat",
+        "Chci ti říct",
+        "Řeknu ti",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+
+    {
+      "id": "C1-O-1",
+      "level": "C1",
+      "type": "open",
+      "q": "Napiš formální dopis (150–220 slov): vysvětli problém a navrhni profesionální řešení.",
+      "minWords": 150,
+      "maxWords": 220
+    },
+
+    /* ================= C2 ================= */
+
+    {
+      "id": "C2-1",
+      "level": "C2",
+      "q": "Vyber správný význam: 'implicitní'",
+      "options": ["implied", "explicit", "clear", "Nevím"],
+      "answerIdx": 0
+    },
+    {
+      "id": "C2-2",
+      "level": "C2",
+      "q": "Vyber nejpřesnější formulaci:",
+      "options": [
+        "Je nezbytné vzít v úvahu všechny faktory",
+        "Musíme to vzít",
+        "To vezmeme",
+        "Nevím"
+      ],
+      "answerIdx": 0
+    },
+
+    {
+      "id": "C2-O-1",
+      "level": "C2",
+      "type": "open",
+      "q": "Napiš esej (250–300 slov) na téma globalizace: výhody, nevýhody, vlastní názor.",
+      "minWords": 250,
+      "maxWords": 300
+    }
+
+  ]
+}
